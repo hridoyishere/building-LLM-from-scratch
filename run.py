@@ -1,35 +1,17 @@
-
 import torch
-from torch.utils.data import Dataset, DataLoader
+import torch.nn as nn
 
-class GPTDataset(Dataset):
-    def __init__(self, tokens, context_size):
-        self.tokens = torch.tensor(tokens)
-        self.context_size = context_size
+vocab_size = 100
+embedding_dim = 5
 
-    def __len__(self):
-        return len(self.tokens) - self.context_size
-
-    def __getitem__(self, index):
-        x = self.tokens[index:index + self.context_size]
-        y = self.tokens[index + 1:index + self.context_size + 1]
-        return x, y
-
-
-tokens = [10, 20, 30, 40, 50, 60, 70, 80]
-
-dataset = GPTDataset(tokens, context_size=3)
-
-dataloader = DataLoader(
-    dataset,
-    batch_size=2,
-    shuffle=False
+embedding_layer = nn.Embedding(
+    vocab_size,
+    embedding_dim
 )
 
-for inputs, targets in dataloader:
-    print("Inputs:")
-    print(inputs)
+token_id = torch.tensor([20])
 
-    print("Targets:")
-    print(targets)
-    print("----------------")
+vector = embedding_layer(token_id)
+
+print(vector)
+print("Shape:", vector.shape)

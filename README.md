@@ -6,11 +6,11 @@
 
 ---
 
-## 📍 Progress
+## Progress
 
 | Stage | Topic | Status |
 |-------|-------|--------|
-| 1 | Text Processing & Tokenization | 🚧 **Current stage** |
+| 1 | Text Processing & Tokenization |  **Current stage** |
 | 2 | Preparing Training Data | ⬜ Planned |
 | 3 | Embeddings | ⬜ Planned |
 | 4 | Attention Mechanism | ⬜ Planned |
@@ -21,7 +21,7 @@
 
 ---
 
-## Stage 1 — Text Processing & Tokenization 🚧
+## Stage 1 — Text Processing & Tokenization 
 
 - Text preprocessing
 - Vocabulary
@@ -124,4 +124,4 @@
 
 ---
 
-## 📂 Project Structure
+## 📂 Project Structure...
