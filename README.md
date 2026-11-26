@@ -10,10 +10,10 @@
 
 | Stage | Topic | Status |
 |-------|-------|--------|
-| 1 | Text Processing & Tokenization |  **Current stage** |
-| 2 | Preparing Training Data | ⬜ Planned |
-| 3 | Embeddings | ⬜ Planned |
-| 4 | Attention Mechanism | ⬜ Planned |
+| 1 | Text Processing & Tokenization |  **Completed** |
+| 2 | Preparing Training Data | **Completed** |
+| 3 | Embeddings | **Completed** |
+| 4 | Attention Mechanism | **Current stage**d |
 | 5 | Transformer Architecture | ⬜ Planned |
 | 6 | Training an LLM | ⬜ Planned |
 | 7 | Text Generation | ⬜ Planned |
