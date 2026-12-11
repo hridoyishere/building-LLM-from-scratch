@@ -1,3 +1,5 @@
+# step 1------------- 
+
 # Read the file
 with open("training_data.txt", "r", encoding="utf-8") as f:
     text = f.read()
@@ -16,6 +18,7 @@ for i, token in enumerate(tokens, start=1):
     print(f"{i:3d}: {token}")
 
 
+# step 2 -----------------
 
 import re
 
@@ -42,6 +45,7 @@ for index, token in enumerate(vocabulary):
 
 
 
+# step 3 -----------------------------------
 
 import re
 
@@ -87,9 +91,7 @@ print("Decoded text:", decoded_text)
 
 
 
-
-
-
+# step 4 --------------------------
 
 import re
 

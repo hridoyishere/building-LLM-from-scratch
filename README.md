@@ -123,5 +123,3 @@
 **Outcome:** Adapt a pretrained model to follow instructions.
 
 ---
-
-## 📂 Project Structure...
