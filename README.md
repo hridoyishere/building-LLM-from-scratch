@@ -123,3 +123,22 @@
 **Outcome:** Adapt a pretrained model to follow instructions.
 
 ---
+
+## AI is a broad field, not a single technology.
+
+![Project Screenshot](./assets/a.jpeg).
+
+## machine learn
+we give the computer thousands of labelled examples.The machine analyses these examples and learns patterns that help distinguish cats from dogs.This is called Machine Learning.
+
+![Project Screenshot](./assets/b.jpeg).
+
+## neural network
+A neural network is a computational model loosely inspired by the human brain.
+It consists of:
+1. Input layer – receives information.
+2. Hidden layers – process information.
+3. Output layer – produces a prediction.
+
+![Project Screenshot](./assets/c.jpeg).
+
